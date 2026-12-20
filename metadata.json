@@ -1,0 +1,6 @@
+{
+  "name": "KelasExcel",
+  "description": "Aplikasi pelatihan harian Microsoft Excel dan Google Sheets 3 bulan (12 minggu, 84 sesi) dengan simulator rumus interaktif, kuis mingguan, referensi shortcut, catatan belajar, timer fokus, dan pelacak streak harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

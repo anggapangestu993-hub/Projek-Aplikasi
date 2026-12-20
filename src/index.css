@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #F6F8F7;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EFF3F0;
+  --color-line: #DFE5E1;
+  --color-line-strong: #C5D0C9;
+
+  --color-ink: #17211C;
+  --color-ink-secondary: #4D5B53;
+  --color-ink-muted: #66756D;
+
+  --color-excel: #107C41;
+  --color-excel-hover: #0B5E31;
+  --color-excel-soft: #E6F4EC;
+  --color-excel-border: #B6DEC6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #107C41;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbars for spreadsheet grid */
+.grid-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.grid-scroll::-webkit-scrollbar-track {
+  background: #F1F4F2;
+}
+.grid-scroll::-webkit-scrollbar-thumb {
+  background: #C5D0C9;
+  border-radius: 4px;
+}
+.grid-scroll::-webkit-scrollbar-thumb:hover {
+  background: #A3B2A8;
+}
